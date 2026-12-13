@@ -1,8 +1,8 @@
 {
   "format": "shift-rescue-build/1",
-  "version": "95d0692cab9e81cefd46",
+  "version": "2befc3ba66309dc715ab",
   "appVersion": "0.2.0",
-  "totalBytes": 11947405,
+  "totalBytes": 11947300,
   "assets": [
     {
       "url": ".nojekyll",
@@ -20,8 +20,8 @@
       "bytes": 1272226
     },
     {
-      "url": "assets/extraction-BF3CCu_4.js",
-      "sha256": "17c41f78b592478214be2579a432f1b1d4d93835b1bc44155dfef6d7c47aeb1e",
+      "url": "assets/extraction-C84Zdkih.js",
+      "sha256": "c6db3475c9f2c52f58add811dad1851046ad1163e4a69f82a0cf11574146fb74",
       "bytes": 6681
     },
     {
@@ -30,9 +30,9 @@
       "bytes": 6121879
     },
     {
-      "url": "assets/index-Brf7Ry2T.js",
-      "sha256": "111dc31870e3810b8241cbd30e0534e214c268df5c84c75ea968a4d0882ca15d",
-      "bytes": 3447287
+      "url": "assets/index-BMBHhf4k.js",
+      "sha256": "6d30d7f6f9a108e27520fbe8ade9898d0a5b99fb8a2d75ba8b90446755a989cf",
+      "bytes": 3447182
     },
     {
       "url": "assets/index-DpktNxjP.css",
@@ -56,7 +56,7 @@
     },
     {
       "url": "index.html",
-      "sha256": "fb3a6f49277a15b94660280b585870e705fabc5ae24981fcc3ac3d038a56f0e1",
+      "sha256": "6b424c952083e84cf23cdcaee064c1a2392043e9ff9d6e3bc0ab1748f154897d",
       "bytes": 876
     },
     {
