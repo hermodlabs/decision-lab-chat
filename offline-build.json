@@ -1,8 +1,8 @@
 {
   "format": "shift-rescue-build/1",
-  "version": "2befc3ba66309dc715ab",
+  "version": "9f19029d85d79186670a",
   "appVersion": "0.2.0",
-  "totalBytes": 11947300,
+  "totalBytes": 11675805,
   "assets": [
     {
       "url": ".nojekyll",
@@ -15,29 +15,34 @@
       "bytes": 940083
     },
     {
-      "url": "assets/analysis.worker-L1Mb7Kin.js",
-      "sha256": "a38fa18893450af62eb6bb851fd8021173c3f22ed3102462e826f0f2ed683e11",
-      "bytes": 1272226
+      "url": "assets/GuidedConversationApp-BhBxfujB.css",
+      "sha256": "8bc33313f29799a3e8b9a5beb5a21d034b154de2239f9c1b012f08aeab99096e",
+      "bytes": 129791
     },
     {
-      "url": "assets/extraction-C84Zdkih.js",
-      "sha256": "c6db3475c9f2c52f58add811dad1851046ad1163e4a69f82a0cf11574146fb74",
-      "bytes": 6681
+      "url": "assets/GuidedConversationApp-CHjlEzVg.js",
+      "sha256": "a6994f9c51e55e8ce60e94becdf49948eb1c61819fad75ba8143a037c26223b7",
+      "bytes": 2976292
     },
     {
-      "url": "assets/extraction.worker-BV7K4VBk.js",
-      "sha256": "c4157f316d733f0a60a06609156abc9136a90f6bddf0cda6927a964aa0420819",
-      "bytes": 6121879
+      "url": "assets/analysis.worker-BbPBsSRE.js",
+      "sha256": "848b025ab1f4f3f88504fda6aa30e7d47a2c5fd2c55b44f9c3e0ab4e2ef3c0bb",
+      "bytes": 1278032
     },
     {
-      "url": "assets/index-BMBHhf4k.js",
-      "sha256": "6d30d7f6f9a108e27520fbe8ade9898d0a5b99fb8a2d75ba8b90446755a989cf",
-      "bytes": 3447182
+      "url": "assets/index-B8XD6eIX.css",
+      "sha256": "1c298d94816d5036cc862a6861ba757fd04e186a20ecee66c18c77250d234ef2",
+      "bytes": 686
     },
     {
-      "url": "assets/index-DpktNxjP.css",
-      "sha256": "1df9f3dce6a1bfa12bae570f2491b1794c2238b6ad9c6ceb6649517fa231009a",
-      "bytes": 154526
+      "url": "assets/index-DLHaMKVk.js",
+      "sha256": "67482ccfc40a320cf16b8f3131ee90492cf5e0e2cd4e3de738027c7ad28643d2",
+      "bytes": 223958
+    },
+    {
+      "url": "assets/wording.worker-BgM3X542.js",
+      "sha256": "a4c4ae060ff835b614ac135cff53f3815b1703725cd3a3a05a9299141bb76a83",
+      "bytes": 6122240
     },
     {
       "url": "icons/shift-rescue-192.png",
@@ -56,7 +61,7 @@
     },
     {
       "url": "index.html",
-      "sha256": "6b424c952083e84cf23cdcaee064c1a2392043e9ff9d6e3bc0ab1748f154897d",
+      "sha256": "8a5d6319e62304857462fc1c462bd99f5517f48436bfd1179c75a6d4af1de323",
       "bytes": 876
     },
     {
