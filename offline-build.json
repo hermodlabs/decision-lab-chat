@@ -1,8 +1,8 @@
 {
   "format": "shift-rescue-build/1",
-  "version": "9f19029d85d79186670a",
+  "version": "27dbb3505730ee797169",
   "appVersion": "0.2.0",
-  "totalBytes": 11675805,
+  "totalBytes": 16887733,
   "assets": [
     {
       "url": ".nojekyll",
@@ -11,38 +11,208 @@
     },
     {
       "url": "THIRD_PARTY_NOTICES.txt",
-      "sha256": "d908ac20ba5e1f3fbe28250ebebbddaae32eaaa089876082a1f6dd53cf58c3f8",
-      "bytes": 940083
+      "sha256": "9cb83ca813d658e5ed320f645652df237c911286b38bbbf037d188f163bd9285",
+      "bytes": 940088
     },
     {
-      "url": "assets/GuidedConversationApp-BhBxfujB.css",
-      "sha256": "8bc33313f29799a3e8b9a5beb5a21d034b154de2239f9c1b012f08aeab99096e",
-      "bytes": 129791
+      "url": "assets/GuidedConversationApp-Db-eGG_3.js",
+      "sha256": "a82e6fadf382fe428eb283e0a014765af1d21c1b47c7fd3b7bd8e7ad41686b6a",
+      "bytes": 1970928
     },
     {
-      "url": "assets/GuidedConversationApp-CHjlEzVg.js",
-      "sha256": "a6994f9c51e55e8ce60e94becdf49948eb1c61819fad75ba8143a037c26223b7",
-      "bytes": 2976292
+      "url": "assets/GuidedConversationApp-WrvU1uQe.css",
+      "sha256": "592b92de9cebe7b2a33a0ce936fc4479840199fdbff9fe23950ad9e6c81062fb",
+      "bytes": 146959
     },
     {
-      "url": "assets/analysis.worker-BbPBsSRE.js",
-      "sha256": "848b025ab1f4f3f88504fda6aa30e7d47a2c5fd2c55b44f9c3e0ab4e2ef3c0bb",
-      "bytes": 1278032
+      "url": "assets/GuidedScenarioStory-CdHIjbZQ.css",
+      "sha256": "30b2c1c0c7ed1ead2cdada1d51438b5d96e012d936822511d3acc96dd7d87af5",
+      "bytes": 26985
     },
     {
-      "url": "assets/index-B8XD6eIX.css",
-      "sha256": "1c298d94816d5036cc862a6861ba757fd04e186a20ecee66c18c77250d234ef2",
-      "bytes": 686
+      "url": "assets/GuidedScenarioStory-szypMy99.js",
+      "sha256": "29fd8dbc0e728b8b15cdf431ca021faca322c96edbd8b96a8223e183dedd3989",
+      "bytes": 54632
     },
     {
-      "url": "assets/index-DLHaMKVk.js",
-      "sha256": "67482ccfc40a320cf16b8f3131ee90492cf5e0e2cd4e3de738027c7ad28643d2",
-      "bytes": 223958
+      "url": "assets/ReportExamplePreview-C9_lhlGS.js",
+      "sha256": "f261d9ba51fedb1a92d17faf246539bdb575dbf2851108e163bed9e0dbccc44d",
+      "bytes": 5635
+    },
+    {
+      "url": "assets/ReportExamplePreview-CUb3SvJL.css",
+      "sha256": "55ccce2cf3e73a1a7c4b6c123bc914cb40004805321065b4f3a128119e0b4e5d",
+      "bytes": 2592
+    },
+    {
+      "url": "assets/ReportManual-B4uvxkkb.css",
+      "sha256": "7b0f3cacc7ea585bd647998746d6e6b58a71810357e220c044b016f602ffb1e8",
+      "bytes": 2366
+    },
+    {
+      "url": "assets/ReportManual-Py1ismY9.js",
+      "sha256": "aa09fb366bf07fdcc0fb791e3deace0b15263d366c312744a091cdfd61c84879",
+      "bytes": 9909
+    },
+    {
+      "url": "assets/ScenarioVideo-CiD62gM0.js",
+      "sha256": "6240231547312a4949964af19766159e1c7f93eb9c5397f238ecc17bf654f369",
+      "bytes": 25383
+    },
+    {
+      "url": "assets/ScenarioVideo-bH4OCiPf.css",
+      "sha256": "6e22216781ae97a8d95fd5903d981d21f8dc82ed640795b2592eef55389fc369",
+      "bytes": 2570
+    },
+    {
+      "url": "assets/TipoutOntology-Bb-F97HD.js",
+      "sha256": "f470e0a646ff7a457ce383a9df11110fc094311bca8ff1e21436161ee2ca9745",
+      "bytes": 22911
+    },
+    {
+      "url": "assets/TipoutOntology-CNuTDwVD.css",
+      "sha256": "102b11818146faf433273ffc1fb578bcf4efb39279e5f709b7a9353950d8c46e",
+      "bytes": 9494
+    },
+    {
+      "url": "assets/analysis.worker-Pro9iAQY.js",
+      "sha256": "c867954238f64318e33e2756770906c2d42bd4780447b3f33afed3b1623a733c",
+      "bytes": 1278288
+    },
+    {
+      "url": "assets/catalogue-Cf3imyxp.js",
+      "sha256": "ada86e656b110078c1fc43e8b359f2730caf64641ffed92d21bc47efe75d2776",
+      "bytes": 59606
+    },
+    {
+      "url": "assets/catalogue-Pq5MftGe.js",
+      "sha256": "a365cbe7cb77deb133d3931e694a168e0a935ce3e711e6359b47c58cc22615d1",
+      "bytes": 48859
+    },
+    {
+      "url": "assets/contracts-DLSw0kPM.js",
+      "sha256": "82086ae96faa506f675bbbf8a3d721037f1c133e6c49bd8125edf7a7c1d9e99b",
+      "bytes": 1200251
+    },
+    {
+      "url": "assets/examples-_r8m3wfZ.js",
+      "sha256": "743959c422e2109a45b6dea67db86799a53eefab54fb7b3b5837efb389088ec1",
+      "bytes": 85
+    },
+    {
+      "url": "assets/highlights-Iir-3KSc.js",
+      "sha256": "10093076934e70fc8cc76e09b432378708ff1a0b51df7771d4e4683b8182c2b6",
+      "bytes": 4301
+    },
+    {
+      "url": "assets/index-BYrbQ2Eg.js",
+      "sha256": "5ba0badd32b7d9851e5b853e2c1234566c10ff7cbae2de80915af409da274db9",
+      "bytes": 223684
+    },
+    {
+      "url": "assets/index-CwDsxvy_.css",
+      "sha256": "8caf1dabc5cdcf11578729ed032879c4660c90e055dfdc4b1b52923ac4ecf2af",
+      "bytes": 17560
+    },
+    {
+      "url": "assets/model-CcvU64dI.js",
+      "sha256": "0b5d60d1926c74f5914ce6529566bba506041d9d82ac38cb85eb81e6a03e3816",
+      "bytes": 27028
+    },
+    {
+      "url": "assets/model-Do1pXH54.js",
+      "sha256": "4e2a72fc528d62aff4c6404f366f70d5bdf3ccfc6d4baabccd289273ea8783dd",
+      "bytes": 6166
+    },
+    {
+      "url": "assets/model-NxWVOf_P.js",
+      "sha256": "016f74d38d2a0f13401efd17fff6f4b368bc18c78ff14126cdf588df82657c19",
+      "bytes": 22480
+    },
+    {
+      "url": "assets/readiness-BgHexdr9.js",
+      "sha256": "1351f74c26862557c9308280f3eaa6528fad328cb5b6fc83b62cd9b971b539a5",
+      "bytes": 323782
+    },
+    {
+      "url": "assets/report-data-equipment-D6TFyiYf.js",
+      "sha256": "e0f55a85564aaa155b24988ddae30fd54af12adbf8c46f66429c5df06a16234f",
+      "bytes": 257305
+    },
+    {
+      "url": "assets/report-data-operations-dGGu2P_X.js",
+      "sha256": "cb91d17e65edf385988610a4ed2cffcc6c0960e540162211600331604daa8fab",
+      "bytes": 521642
+    },
+    {
+      "url": "assets/report-data-staffing-DHAzwTb7.js",
+      "sha256": "a29039f14aa6ce1e329732fe615c2edb9fdde0f9fc646d90ff1bf07ad9ca9c67",
+      "bytes": 1217678
+    },
+    {
+      "url": "assets/report-data-tipout-BwtySVJ0.js",
+      "sha256": "fe1091a98aa42375e64082a9a5c99f2cbced63d49baf276b18f7af7b7d2d318a",
+      "bytes": 122207
+    },
+    {
+      "url": "assets/rolldown-runtime-hePW80VL.js",
+      "sha256": "580ad8c58061a4dde99bde0a56905e382f0568516ee2f5b84dbfb52085709021",
+      "bytes": 716
+    },
+    {
+      "url": "assets/scenario-data-equipment-CFSkxVCX.js",
+      "sha256": "b0d92ef4313c9abb50c1fd5826dbabc062ff61672961cd516ecbbdc2d159102b",
+      "bytes": 304924
+    },
+    {
+      "url": "assets/scenario-data-staffing-BHmxrnpS.js",
+      "sha256": "28d8c0d623f839dd5c8e9c9270dee635aaa1283710c6d076a5fe3065d92fce61",
+      "bytes": 1080501
+    },
+    {
+      "url": "assets/scenario-data-tipout-CDHx1CAm.js",
+      "sha256": "723022769255240c4d2a0ff0cb5ac27d2f281defb996d1f00e79752bf4dd668c",
+      "bytes": 266324
+    },
+    {
+      "url": "assets/scenario-data-tipout-advanced-3PXpvhly.js",
+      "sha256": "3d41ad9f5d025baf33acdc534cc76e2c8053282e683041d09fbe72b080198a77",
+      "bytes": 526641
     },
     {
       "url": "assets/wording.worker-BgM3X542.js",
       "sha256": "a4c4ae060ff835b614ac135cff53f3815b1703725cd3a3a05a9299141bb76a83",
       "bytes": 6122240
+    },
+    {
+      "url": "icons/README.md",
+      "sha256": "29cf1becfe0ada270011542bf87339cfd02fa4335e807da133a86b0fe8cbaea0",
+      "bytes": 984
+    },
+    {
+      "url": "icons/decision-lab-chat-180.png",
+      "sha256": "8eb9cc66784265bcfcaedf6e7958ef6a6f0d3e9ce2ba53d81ef9e4a040785548",
+      "bytes": 5485
+    },
+    {
+      "url": "icons/decision-lab-chat-192.png",
+      "sha256": "d950dc37f105257874901af90b26de7ecdfcf322815d4d0f94730e84f27cec3f",
+      "bytes": 5808
+    },
+    {
+      "url": "icons/decision-lab-chat-32.png",
+      "sha256": "4d7410b6ddeb1450a246b7d9fdb7fe6c1e5437acbb9f9a9c45758f0eb81cb65f",
+      "bytes": 1012
+    },
+    {
+      "url": "icons/decision-lab-chat-512.png",
+      "sha256": "c7e28b658e8bf76cf29780a693aedf222939c39e3b118848159488da801fcffe",
+      "bytes": 15759
+    },
+    {
+      "url": "icons/decision-lab-chat.svg",
+      "sha256": "2f40c8098b52b76e687fcf22102bbfdf1564005b645af808ab684ed349bd7b3e",
+      "bytes": 837
     },
     {
       "url": "icons/shift-rescue-192.png",
@@ -61,13 +231,161 @@
     },
     {
       "url": "index.html",
-      "sha256": "8a5d6319e62304857462fc1c462bd99f5517f48436bfd1179c75a6d4af1de323",
-      "bytes": 876
+      "sha256": "b2d54ccc72d7726083412910a73df93e7aacd4db8fd53f43fd5971c3e65e6e2e",
+      "bytes": 1229
     },
     {
       "url": "manifest.webmanifest",
-      "sha256": "2bc3d3a5defb400a81fe38dd48d8841598c05aee75c6d3a96cb222a9861fa51d",
-      "bytes": 552
+      "sha256": "e5d485025b093eab542c763ef834c345bd73e5c6136dd796ca3c0b4f8ea2db15",
+      "bytes": 604
+    }
+  ],
+  "onDemandBytes": 90218584,
+  "onDemandAssets": [
+    {
+      "url": "scenario-videos/01-build-a-workable-saturday-schedule.jpg",
+      "sha256": "c42ee82ebbe820c77a336c94b7d241cd4ecd894482d02a034a62f9e52b37cedb",
+      "bytes": 56873
+    },
+    {
+      "url": "scenario-videos/01-build-a-workable-saturday-schedule.mp4",
+      "sha256": "7a2ee96d9dbdc1da0c6b051ec48d814f4fab3dc5083c211a8b7c2f713f9fe5cf",
+      "bytes": 9155921
+    },
+    {
+      "url": "scenario-videos/01-build-a-workable-saturday-schedule.vtt",
+      "sha256": "a7dc340350b3878c555324c5cbe023135be3f3be47778d753d44ecd44a61283e",
+      "bytes": 7608
+    },
+    {
+      "url": "scenario-videos/02-rescue-the-schedule-after-a-sick-call.jpg",
+      "sha256": "4c5eeb3a8c2b7d9bb49d2028cd4b6f8beb0429d238392bb2ee2394ad903b5ebd",
+      "bytes": 52863
+    },
+    {
+      "url": "scenario-videos/02-rescue-the-schedule-after-a-sick-call.mp4",
+      "sha256": "a0b324c9c67cca6e251fc8e1da7cdc76a86880a7451aa484a1af56a2c43f791f",
+      "bytes": 9548579
+    },
+    {
+      "url": "scenario-videos/02-rescue-the-schedule-after-a-sick-call.vtt",
+      "sha256": "60324fc43e6709fa6e977204b6b8607b07642fcebee8964c92c0131e86723908",
+      "bytes": 7245
+    },
+    {
+      "url": "scenario-videos/03-toy-tipout-establish-the-forecast.jpg",
+      "sha256": "e86f25ece271b6628e089c29d9f3a00646dc84f4db012645e834cee9200c3433",
+      "bytes": 54338
+    },
+    {
+      "url": "scenario-videos/03-toy-tipout-establish-the-forecast.mp4",
+      "sha256": "2bdf3c2aeb6803c45cfce5e62d6c4bce1356faba171bdbebb07794522ba93a2d",
+      "bytes": 9971233
+    },
+    {
+      "url": "scenario-videos/03-toy-tipout-establish-the-forecast.vtt",
+      "sha256": "9a58fa31b9fc4506237100eaaa7f18331f96dec3ff3f76fa91cce36a36f189c6",
+      "bytes": 8700
+    },
+    {
+      "url": "scenario-videos/04-toy-tipout-explain-the-changed-share.jpg",
+      "sha256": "51f9b99cb8aa7e26457198b78e98805727e7a2a9e8215c3d1b8516424ba63543",
+      "bytes": 54638
+    },
+    {
+      "url": "scenario-videos/04-toy-tipout-explain-the-changed-share.mp4",
+      "sha256": "4d8f60ab41c1b1de0e6c4b33949bbaf5fe75d59fa4923352759e001b348ea0e6",
+      "bytes": 7274205
+    },
+    {
+      "url": "scenario-videos/04-toy-tipout-explain-the-changed-share.vtt",
+      "sha256": "f635a532108ee0a51e56491345cbbddf87ba0d98f5f2aa7e99ca36417588722d",
+      "bytes": 6502
+    },
+    {
+      "url": "scenario-videos/05-toy-tipout-check-the-payments.jpg",
+      "sha256": "8ed8fa0fc06f8c5d324df476959fe055b53fe83c00fc26174e3e8a4131226fd8",
+      "bytes": 50874
+    },
+    {
+      "url": "scenario-videos/05-toy-tipout-check-the-payments.mp4",
+      "sha256": "fbd116f894da5ef27309046cc65666acc808e56367d8623f415f8ca2d08978ff",
+      "bytes": 8698127
+    },
+    {
+      "url": "scenario-videos/05-toy-tipout-check-the-payments.vtt",
+      "sha256": "8eb972d75f9f9f0e8dabad28c0738812f9bba7bd7a8140d7e80902b1b8e3559c",
+      "bytes": 6789
+    },
+    {
+      "url": "scenario-videos/06-equip-two-overlapping-services.jpg",
+      "sha256": "a3e9394c7cdf40dc8479dd8075aa42b1c6548585928469d4c2c201cad541345b",
+      "bytes": 74531
+    },
+    {
+      "url": "scenario-videos/06-equip-two-overlapping-services.mp4",
+      "sha256": "72445d5e99f10f1c879ba56d9f415a84b2e42612a34c4e0e5ca004755360cfcb",
+      "bytes": 11023597
+    },
+    {
+      "url": "scenario-videos/06-equip-two-overlapping-services.vtt",
+      "sha256": "dfc90d045c090d39663e61ca477df8606a2b9330919b869de827581a888a5be3",
+      "bytes": 9125
+    },
+    {
+      "url": "scenario-videos/07-busy-tipout-establish-the-forecast.jpg",
+      "sha256": "5870792ed31b3190ede642acca1562d6099593e97dc298b85c6ecb5203675c60",
+      "bytes": 67963
+    },
+    {
+      "url": "scenario-videos/07-busy-tipout-establish-the-forecast.mp4",
+      "sha256": "65279f00a8ce0ec3f86edaf1233391862d6ac03891f3d34f2d84e74963c210c2",
+      "bytes": 10761793
+    },
+    {
+      "url": "scenario-videos/07-busy-tipout-establish-the-forecast.vtt",
+      "sha256": "f9b99fe9b8be08b9af003d99d4e6485a2344ef4e6284911b123ff8434bd45556",
+      "bytes": 8839
+    },
+    {
+      "url": "scenario-videos/08-busy-tipout-explain-the-smaller-share.jpg",
+      "sha256": "1692c591f3e4c94240657d70b8e23b416f272d04d1dd0cdf0250741973b0e926",
+      "bytes": 67968
+    },
+    {
+      "url": "scenario-videos/08-busy-tipout-explain-the-smaller-share.mp4",
+      "sha256": "1f93472e0c57fb84a4329f18de20bd7d78e5118402021a7e7d29cc8eb06d614d",
+      "bytes": 12678512
+    },
+    {
+      "url": "scenario-videos/08-busy-tipout-explain-the-smaller-share.vtt",
+      "sha256": "73e4024b7ead31813e2142a9a4f53b96d6fc62396945abb1e1a9bb2e77fc33f8",
+      "bytes": 9552
+    },
+    {
+      "url": "scenario-videos/09-busy-tipout-check-the-payments.jpg",
+      "sha256": "e7501a0fd590cb4f6332deb00503aaacb35a99dfb1e2f0b32d3b531f33b02eec",
+      "bytes": 54517
+    },
+    {
+      "url": "scenario-videos/09-busy-tipout-check-the-payments.mp4",
+      "sha256": "7426949af7b67030970e6df41ba9d88fa44d52760987407742b77bc7c6c2bbcd",
+      "bytes": 10499254
+    },
+    {
+      "url": "scenario-videos/09-busy-tipout-check-the-payments.vtt",
+      "sha256": "13a37e2112631117597097c0f031c76072a28f7f20b1f9c18ff04f2b6d8011e2",
+      "bytes": 7528
+    },
+    {
+      "url": "scenario-videos/README.md",
+      "sha256": "770512236b060920e70d5da5983720ddd2add6d5a354db9b045994eae49e23ff",
+      "bytes": 910
+    }
+  ],
+  "runtimeConfiguration": [
+    {
+      "url": "scenario-videos.config.json"
     }
   ]
 }

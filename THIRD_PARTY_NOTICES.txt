@@ -1,5 +1,5 @@
 THIRD-PARTY NOTICES
-Shift Rescue
+Decision Lab Chat
 
 Generated from the app dependency lock template and its installed npm packages.
 Includes the standalone application runtime, development and test dependencies.
