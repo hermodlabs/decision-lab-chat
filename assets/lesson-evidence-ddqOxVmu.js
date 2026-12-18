@@ -1,4 +1,4 @@
-import{A as e}from"./GuidedConversationApp-CImCC6Ww.js";function t(e){return e&&typeof e==`object`&&(Object.values(e).forEach(t),Object.freeze(e)),e}var n=t({10:{offer:{fullText:`Check this schedule:
+import{A as e}from"./GuidedConversationApp-C7Fc49nG.js";function t(e){return e&&typeof e==`object`&&(Object.values(e).forEach(t),Object.freeze(e)),e}var n=t({10:{offer:{fullText:`Check this schedule:
 The workplace is Harbor Kitchen.
 Our schedule uses the America/Chicago time zone.
 Currency: USD
