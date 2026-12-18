@@ -1,5 +1,10 @@
 {
   "version": 1,
   "baseUrl": "https://d284m5972ninl5.cloudfront.net/decision-lab-chat/scenarios/release-5efe52d97699e3bb/",
-  "scenarios": {}
+  "scenarios": {
+    "reuse-the-team-check-the-week": {"published": false},
+    "spot-the-missing-hour": {"published": false},
+    "correct-a-shift-fee": {"published": false},
+    "ask-before-the-backup-expires": {"published": false}
+  }
 }
