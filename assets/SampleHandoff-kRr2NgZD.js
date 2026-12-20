@@ -1,4 +1,4 @@
-import{l as e,n as t}from"./index-CRSWg4WN.js";import{t as n}from"./review-dialog-7HoQJkMU.js";e();function r(e){return e&&typeof e==`object`&&(Object.values(e).forEach(r),Object.freeze(e)),e}var i=r({sections:[{title:`Decision brief`,markdown:`# Staffing decision handoff
+import{l as e,n as t}from"./index-D92-R4LD.js";import{t as n}from"./review-dialog-CBpULY0D.js";e();function r(e){return e&&typeof e==`object`&&(Object.values(e).forEach(r),Object.freeze(e)),e}var i=r({sections:[{title:`Decision brief`,markdown:`# Staffing decision handoff
 
 Harbor Kitchen · revision 2 · prepared Jun 11, 2026, 4:00 PM UTC
 
@@ -60,6 +60,7 @@ No execution, outcome or lesson has been recorded.`},{title:`Evidence`,markdown:
 - conversation-6.txt line 40 · “Nora can probably work Saturday if childcare works out.”
 - Provisional choice · Luis and Ben for $175.00. The same assignments passed with and without Nora available · Ben for Saturday dinner · Server position 2, Luis for Saturday dinner · Server position 1.
 - Can we wait for Nora? No. Ben must be booked by 2026-06-11 12:00. Waiting for Nora could leave you without cover. The earlier booking is still a separate option.
+- Latest usable reply · 2026-06-11 11:45 · Ben must be booked by 12:00. Allow 15 minutes to arrange cover.
 - Local time · America/Chicago
 - Nora replies by · 2026-06-11 15:00
 - Publish by · 2026-06-11 16:00
@@ -70,7 +71,8 @@ No execution, outcome or lesson has been recorded.`},{title:`Evidence`,markdown:
 - Ready by · 2026-06-11 15:15
 - These two cases assume a definite yes or an explicit decline. Silence leaves the question open.
 - Only the stated deadlines and permissions are considered. Verify that people accept the work before publishing.
-- Timing supplied in turn-9 and turn-11. Recording this choice did not book anyone.
+- Timing supplied in turn-9 and turn-11.
+- Recording this choice did not book anyone.
 - Both searches finished. They found 6 assignments with Nora available and 2 without. Identical positions show one checked example per team.
 - Open to change · Saturday dinner · Server position 2, Saturday dinner · Server position 1.
 - Kept fixed · none.
@@ -87,9 +89,11 @@ Generated at 2026-06-11T16:00:00.000Z
 
 Case reference · 4096ae0cdcd8e31bdd0372fa1258ac506a1cdbed33dce870a6c4c96cf0dbe3f2
 
-Journal reference · 6ee23eacd157186d815a41ef3af947d8cd7669d1b14da46212533e5cdba03d3b
+Journal reference · 5d6c1f4e31d67032aaf58c090b46e4cde76de95dcc977a054abcb89035f6a145
 
-- Provisional choice 1 · provisional record 547f8f291823ffad9144a0c00c077f6e9c82c761ea9f651d61959fcbed4248af · original case 4096ae0cdcd8e31bdd0372fa1258ac506a1cdbed33dce870a6c4c96cf0dbe3f2 · availability checks df9ead6ab683bff2cb09c7b20b209d550ab9aa6435fce674cdf3936c2502601f and 47502b5e540db2f3fc1a3b5b69eb524bf70329ebaa04b587fce7ea2758077509
+Current timing reference · 89e0dd8a8ca88ce8767f8b4ba9a4c87e04dba70e8263b982ad9875778611f71b
+
+- Provisional choice 1 · provisional record 4832c3d97d1f5c39b7eef9e38395f4e7e9abf224a52a04d62df364a38c8389b0 · original case 4096ae0cdcd8e31bdd0372fa1258ac506a1cdbed33dce870a6c4c96cf0dbe3f2 · availability checks df9ead6ab683bff2cb09c7b20b209d550ab9aa6435fce674cdf3936c2502601f and 47502b5e540db2f3fc1a3b5b69eb524bf70329ebaa04b587fce7ea2758077509 · response finding 065b3df5e1087dc6ccc7657c8e66235091862a7c75676de6b26f015c4bf159a8
 
 No checked schedule is attached. The alternatives above depend on the stated availability assumptions.`}],markdown:`# Staffing decision handoff
 
@@ -157,6 +161,7 @@ No execution, outcome or lesson has been recorded.
 - conversation-6.txt line 40 · “Nora can probably work Saturday if childcare works out.”
 - Provisional choice · Luis and Ben for $175.00. The same assignments passed with and without Nora available · Ben for Saturday dinner · Server position 2, Luis for Saturday dinner · Server position 1.
 - Can we wait for Nora? No. Ben must be booked by 2026-06-11 12:00. Waiting for Nora could leave you without cover. The earlier booking is still a separate option.
+- Latest usable reply · 2026-06-11 11:45 · Ben must be booked by 12:00. Allow 15 minutes to arrange cover.
 - Local time · America/Chicago
 - Nora replies by · 2026-06-11 15:00
 - Publish by · 2026-06-11 16:00
@@ -167,7 +172,8 @@ No execution, outcome or lesson has been recorded.
 - Ready by · 2026-06-11 15:15
 - These two cases assume a definite yes or an explicit decline. Silence leaves the question open.
 - Only the stated deadlines and permissions are considered. Verify that people accept the work before publishing.
-- Timing supplied in turn-9 and turn-11. Recording this choice did not book anyone.
+- Timing supplied in turn-9 and turn-11.
+- Recording this choice did not book anyone.
 - Both searches finished. They found 6 assignments with Nora available and 2 without. Identical positions show one checked example per team.
 - Open to change · Saturday dinner · Server position 2, Saturday dinner · Server position 1.
 - Kept fixed · none.
@@ -186,8 +192,10 @@ Generated at 2026-06-11T16:00:00.000Z
 
 Case reference · 4096ae0cdcd8e31bdd0372fa1258ac506a1cdbed33dce870a6c4c96cf0dbe3f2
 
-Journal reference · 6ee23eacd157186d815a41ef3af947d8cd7669d1b14da46212533e5cdba03d3b
+Journal reference · 5d6c1f4e31d67032aaf58c090b46e4cde76de95dcc977a054abcb89035f6a145
 
-- Provisional choice 1 · provisional record 547f8f291823ffad9144a0c00c077f6e9c82c761ea9f651d61959fcbed4248af · original case 4096ae0cdcd8e31bdd0372fa1258ac506a1cdbed33dce870a6c4c96cf0dbe3f2 · availability checks df9ead6ab683bff2cb09c7b20b209d550ab9aa6435fce674cdf3936c2502601f and 47502b5e540db2f3fc1a3b5b69eb524bf70329ebaa04b587fce7ea2758077509
+Current timing reference · 89e0dd8a8ca88ce8767f8b4ba9a4c87e04dba70e8263b982ad9875778611f71b
+
+- Provisional choice 1 · provisional record 4832c3d97d1f5c39b7eef9e38395f4e7e9abf224a52a04d62df364a38c8389b0 · original case 4096ae0cdcd8e31bdd0372fa1258ac506a1cdbed33dce870a6c4c96cf0dbe3f2 · availability checks df9ead6ab683bff2cb09c7b20b209d550ab9aa6435fce674cdf3936c2502601f and 47502b5e540db2f3fc1a3b5b69eb524bf70329ebaa04b587fce7ea2758077509 · response finding 065b3df5e1087dc6ccc7657c8e66235091862a7c75676de6b26f015c4bf159a8
 
 No checked schedule is attached. The alternatives above depend on the stated availability assumptions.`,filename:`staffing-handoff-revision-2.md`}),a=t();function o(){return(0,a.jsxs)(`section`,{className:`decision-article__sample`,"data-testid":`decision-handoff`,children:[(0,a.jsx)(`h5`,{children:`Inspect Alex’s original handoff`}),(0,a.jsx)(`p`,{children:`Alex prepared this copy at 11 a.m. in Chicago, an hour before Ben’s deadline. The document uses UTC for its preparation time. Look for Nora in the recorded schedule and Ben in the provisional choice.`}),i.sections.map(({title:e,markdown:t})=>(0,a.jsxs)(`details`,{className:`decision-article__fold`,children:[(0,a.jsx)(`summary`,{children:e}),(0,a.jsx)(`div`,{className:`dl-document`,dangerouslySetInnerHTML:{__html:n(t)}})]},e)),(0,a.jsx)(`a`,{className:`dl-button`,download:i.filename,href:`data:text/markdown;charset=utf-8,`+encodeURIComponent(i.markdown),children:`Download example handoff (.md)`})]})}export{o as default};
