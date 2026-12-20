@@ -1,4 +1,4 @@
-import{i as e,r as t,t as n}from"./verified-Dx09nlSd.js";import{a as r,i,n as a,o,r as s}from"./standalone-MhMSuQUJ.js";import{v as c}from"./GuidedConversationApp-CzicRHjz.js";function l(e){return e&&typeof e==`object`&&(Object.values(e).forEach(l),Object.freeze(e)),e}var u=l({10:{offer:{fullText:`Check this schedule:
+import{i as e,r as t,t as n}from"./verified-DOC9buUl.js";import{a as r,i,n as a,o,r as s}from"./standalone-MhMSuQUJ.js";import{_ as c}from"./GuidedConversationApp-v6JzdrCp.js";function l(e){return e&&typeof e==`object`&&(Object.values(e).forEach(l),Object.freeze(e)),e}var u=l({10:{offer:{fullText:`Check this schedule:
 The workplace is Harbor Kitchen.
 Our schedule uses the America/Chicago time zone.
 Currency: USD
