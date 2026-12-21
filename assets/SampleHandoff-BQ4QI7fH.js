@@ -1,4 +1,4 @@
-import{l as e,n as t}from"./index-DcCgM59A.js";import{s as n}from"./Reports-HFQ7O7dc.js";e();function r(e){return e&&typeof e==`object`&&(Object.values(e).forEach(r),Object.freeze(e)),e}var i=r({sections:[{title:`Decision brief`,markdown:`# Staffing decision handoff
+import{l as e,n as t}from"./index-D-sbOcgq.js";import{s as n}from"./Reports-B2Bu4oAq.js";e();function r(e){return e&&typeof e==`object`&&(Object.values(e).forEach(r),Object.freeze(e)),e}var i=r({sections:[{title:`Decision brief`,markdown:`# Staffing decision handoff
 
 Harbor Kitchen · revision 2 · prepared Jun 11, 2026, 4:00 PM UTC
 
