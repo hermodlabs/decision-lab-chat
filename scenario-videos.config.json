@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "baseUrl": "https://d284m5972ninl5.cloudfront.net/decision-lab-chat/scenarios/release-70ef910a78113cfd/",
+  "scenarios": {
+    "investigate-disputed-hours": {
+      "published": false
+    },
+    "correct-an-accepted-tipout": {
+      "published": false
+    }
+  }
+}
